@@ -1,25 +1,25 @@
-# Rohit Kumar
+![Rohit Kumar · Full-stack developer · Java, Spring Boot and React](route-map.svg)
 
-**Computer Science Engineering student · Java & full-stack development**
+[LinkedIn](https://www.linkedin.com/in/rohit-kumar-5974a/)  ·  [LeetCode](https://leetcode.com/u/Rohit1w3/)  ·  [Software labs](https://github.com/rohitk845/software-labs)
 
-I build Java applications and interactive tools for exploring algorithms. I’m looking for software developer roles where I can work on backend services and the interfaces people use to access them.
+I’m Rohit, a Computer Science Engineering student looking for Java and full-stack developer roles. I like building things I can test from both sides of a connection. For Roomline, that meant sending two chat messages at the same time, then signing back in to see whether both survived.
 
-[LinkedIn](https://www.linkedin.com/in/rohit-kumar-5974a/) · [LeetCode](https://leetcode.com/u/Rohit1w3/) · [Repositories](https://github.com/rohitk845?tab=repositories)
+### [Roomline](https://github.com/rohitk845/roomline-realtime-chat)  ·  Real-time chat
 
-## Selected projects
+I built a React client and a Spring Boot API for room-based conversations. Spring Security checks the sender’s identity on the server. Each message gets its own MongoDB record, so simultaneous sends don’t overwrite a shared message list.
 
-| Project | What you can try | Built with |
-| --- | --- | --- |
-| [Pathfinding Visualizer](https://github.com/rohitk845/Pathfinding-Visualizer) | Draw walls on a grid and compare how BFS, DFS and Dijkstra explore the same route. | Java · Swing |
-| [Sudoku Solver](https://github.com/rohitk845/Sudoku-master) | Load a puzzle and see how recursive backtracking fills the empty cells. | JavaScript · HTML · CSS |
-| [Video Conferencing Prototype](https://github.com/rohitk845/Audio-Video-Conferencing-Prototype) | Explore how a meeting room handles audio, video, chat and screen sharing. | JavaScript · Agora |
+[How authentication works](https://github.com/rohitk845/roomline-realtime-chat/blob/main/docs/API.md) · [Two-browser test](https://github.com/rohitk845/roomline-realtime-chat/blob/main/frontend/test/browser.mjs) · [Desktop](https://github.com/rohitk845/roomline-realtime-chat/blob/main/docs/desktop.png) · [Mobile](https://github.com/rohitk845/roomline-realtime-chat/blob/main/docs/mobile.png)
 
-## In progress
+### More projects
 
-I’m building a room-based chat application with **Spring Boot, STOMP and MongoDB**. The backend handles room creation and message history. My next step is connecting the React chat screen to the messaging service.
+| Project | What to explore |
+| --- | --- |
+| [Pathfinding Visualizer](https://github.com/rohitk845/Pathfinding-Visualizer) | Draw walls on a Java Swing grid and compare the paths BFS, DFS and Dijkstra find. |
+| [Sudoku Solver](https://github.com/rohitk845/Sudoku-master) | Follow the JavaScript solver as it tries a digit, checks constraints and backtracks. |
+| [Video conferencing prototype](https://github.com/rohitk845/Audio-Video-Conferencing-Prototype) | See how Agora handles video, screen sharing and chat in a browser meeting room. |
 
-## Tools I use
+### Tools I use
 
-- **Backend** · Java, Spring Boot, REST APIs, JDBC, WebSockets
-- **Frontend** · JavaScript, React, HTML, CSS
-- **Data and development** · MySQL, MongoDB, Git, Postman
+**Backend** · Java, Spring Boot, Spring Security, REST, WebSocket, STOMP  
+**Frontend** · React, JavaScript, HTML, CSS  
+**Data and testing** · MongoDB, MySQL, JDBC, JUnit, Playwright
